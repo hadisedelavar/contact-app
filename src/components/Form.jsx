@@ -10,6 +10,9 @@ function Form({ data, setData }) {
     phone: "",
   });
 
+  console.log("hi");
+  
+
   const [disabled, setDisabled] = useState(false);
 
   useEffect(() => {
